@@ -2,7 +2,7 @@
 
 Entry for the **GDG RVCE Interface Unlocked** UI Design Challenge. A playful, neo-brutalist take on the community website: **Home**, **Events** and **Team**, fully responsive, with light and dark themes.
 
-> **Live demo:** _add the deployed link here_ · **Design note:** [`../workspace/04-submission/DESIGN_NOTE.md`](../workspace/04-submission/DESIGN_NOTE.md)
+> **Live demo:**https://gdg-website-beta.vercel.app/ · **Design note:** [`../workspace/04-submission/DESIGN_NOTE.md`](../workspace/04-submission/DESIGN_NOTE.md)
 
 ## Screenshots
 
