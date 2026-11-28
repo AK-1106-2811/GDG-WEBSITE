@@ -2,11 +2,11 @@
 
 Entry for the **GDG RVCE Interface Unlocked** UI Design Challenge. A playful, neo-brutalist take on the community website: **Home**, **Events** and **Team**, fully responsive, with light and dark themes.
 
-> **Live demo:**https://gdg-website-beta.vercel.app/ · **Design note:** [`../workspace/04-submission/DESIGN_NOTE.md`](../workspace/04-submission/DESIGN_NOTE.md)
+> **Live demo:**https://gdg-website-beta.vercel.app/ · 
 
 ## Screenshots
 
-_Add images to `docs/screenshots/` and link them here:_ Home (desktop and mobile), Events tree, Event detail, Team carousel, Fallback page.
+Screenshots are in 
 
 ## What is in it
 
@@ -17,9 +17,39 @@ _Add images to `docs/screenshots/` and link them here:_ Home (desktop and mobile
 - **Fallback page:** every link that has no page yet (and any unknown URL) lands on a clearly labelled 404 fallback with an optional catch-the-packets game and poppable 404 balloons.
 - **Details:** Google-colour cursor with a soft trail, click halo, page transitions, drifting Google-colour stripes that flash when you click the background, light and dark themes.
 
-## Design in a nutshell
+## Design Note:
 
-Neo-brutalist bento: thick outlines, hard shadows, flat colour tiles. The four Google colours carry meaning (each vertical has one). Dark ink text on every colour for contrast (4.6 to 10.5:1). Space Grotesk for text, JetBrains Mono for labels.
+## Short Design Note
+
+**Walk in. Learn it. Ship it.**
+
+I wanted the GDG RVCE site to feel like a place you walk into, not a brochure you scroll past. So the style is **neo-brutalist bento**: thick outlines, hard offset shadows and flat colour tiles on a tidy grid. It is playful and a little raw, which suits a student-built community, but every screen has one clear focus so it never turns into noise. On Home, a tiny isometric campus adds the "place" feeling.
+
+**Colour.** The four Google colours do the work, and they mean something: each GDG vertical owns one, and that colour follows it from the Home map to its event cards and the team carousel. Text on every colour is dark ink, never white (white would only reach 1.7 to 3.9:1 on these colours; ink gets 4.6 to 10.5:1, which passes WCAG AA). Light and dark themes share one set of tokens, so both stay consistent.
+
+**Type.** Space Grotesk for headings and body: friendly, geometric, slightly quirky. JetBrains Mono for dates, badges and labels, a nod to the developers who use the site. Both are open source (SIL OFL) and credited in the footer.
+
+**Brand.** The official logo is used as supplied: plain crops, never recoloured, redrawn or distorted. In the opening animation its two halves only slide and scale evenly; nothing is stretched or squashed. We use the four Google colours, the chapter name, and a footer line saying this is community-run and not an official Google product. Fonts and the Android robot (CC BY 3.0) are credited, no other company's logos appear, and all content is sample content.
+
+**Principles we followed**
+- One focus per screen; hierarchy through size and colour
+- Consistency: shared tokens and components (cards, buttons, chips), so it can grow into the full site
+- Colour with meaning, not decoration
+- Playful but purposeful: every interaction teaches something about the community
+- Accessible by default: contrast, visible focus, keyboard control, labels and alt text, reduced motion respected
+- Light by design: effects pause, stop or switch off when they are not needed
+
+## Additional Details
+
+- **Opening:** the < and > of the logo fly in and join. Click the title and the camera dives into the gap while app-style tiles float away.
+- **Home mini-game:** a 2.5D campus with an Android-robot hero. Seven verticals are seven buildings; walk up for their events, leads and a link to the filtered events page. Robots wander, a drone flies, a fountain runs. It is a still frame until you click.
+- **Events as a tree:** the logo sits in the centre and four branches, in the colours of its tips, grow out to the event cards. Dots travel along the branches and hovering a card lights its path. Search (press /), filters, sort and a countdown too. On phones it becomes a single trunk.
+- **Team:** a looping 3D carousel with filters by vertical; click a person for their intro. Leads come from one data file, so the Team page and the game always agree.
+- **Fallback page:** any link with no page opens a clearly labelled 404 fallback (caution tape, big 404) with an optional catch-the-packets game and poppable 404 balloons.
+- **Small details:** Google-colour cursor with a soft trail, click halo, page transitions, drifting Google-colour stripes that flash when you click the background, light and dark themes.
+- **Responsible:** no tracking, RSVP counters or chat; sample content only (names and portraits are for representation); touch and reduced-motion users get a calmer experience. Each page loads about 95 to 104 kB of JavaScript (from the production build).
+- **Notes for reviewers:** the logo sits on its own light tile because the supplied file is not transparent. The chapter name is our assumption until the organisers confirm it. If the split-logo intro is too much, it is one component to remove.
+- **Stack:** Next.js 14, Tailwind CSS, TypeScript, static data, canvas and SVG.
 
 ## Tech
 
