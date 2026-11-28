@@ -6,7 +6,7 @@ Entry for the **GDG RVCE Interface Unlocked** UI Design Challenge. A playful, ne
 
 ## Screenshots
 
-Screenshots are in 
+Screenshots are in gdg-rvce-interface-unlocked/site/public/ScreenShots
 
 ## What is in it
 
