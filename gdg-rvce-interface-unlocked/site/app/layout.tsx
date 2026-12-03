@@ -8,6 +8,7 @@ import GoogleBackdrop from "@/components/GoogleBackdrop";
 import BgPulse from "@/components/BgPulse";
 import RouteBar from "@/components/RouteBar";
 import CursorTrail from "@/components/CursorTrail";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "GDG on Campus RVCE",
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ClickHalo />
         <Intro />
         <CursorTrail />
+        <Analytics />
       </body>
     </html>
   );
