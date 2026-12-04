@@ -9,6 +9,7 @@ import BgPulse from "@/components/BgPulse";
 import RouteBar from "@/components/RouteBar";
 import CursorTrail from "@/components/CursorTrail";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   title: "GDG on Campus RVCE",
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Intro />
         <CursorTrail />
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
